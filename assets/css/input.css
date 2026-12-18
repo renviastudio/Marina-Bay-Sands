@@ -1,0 +1,197 @@
+@import "tailwindcss";
+
+/* Latin subsets, self-hosted so the first paint does not wait on Google
+   and the type does not swap after the page appears. */
+@font-face {
+  font-family: "Outfit";
+  font-style: normal;
+  font-weight: 300 500;
+  font-display: block;
+  src: url("../fonts/outfit-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Cormorant Garamond";
+  font-style: normal;
+  font-weight: 500 600;
+  font-display: block;
+  src: url("../fonts/cormorant-garamond-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Cormorant Garamond";
+  font-style: italic;
+  font-weight: 500 600;
+  font-display: block;
+  src: url("../fonts/cormorant-garamond-italic-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond", ui-serif, Georgia, "Times New Roman", serif;
+  --color-paper: #f3f0ea;
+  --color-ivory: #e6dfd2;
+  --color-sand: #d4cbbd;
+  --color-mist: #6f675e;
+  --color-ink: #141210;
+  --color-espresso: #1a1714;
+  --color-bronze: #6e5130;
+  --color-gold: #c6a36a;
+  --color-bay: #14302e;
+  --color-wine: #8d3b32;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color-scheme: light;
+  }
+
+  body {
+    @apply overflow-x-clip bg-paper font-sans text-ink antialiased;
+  }
+
+  input[type="date"],
+  input[type="email"],
+  input[type="search"] {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  ::selection {
+    background: #c6a36a;
+    color: #141210;
+  }
+
+  :focus-visible {
+    outline: 2px solid #c6a36a;
+    outline-offset: 3px;
+  }
+
+  [id] {
+    scroll-margin-top: 6.5rem;
+  }
+}
+
+@layer components {
+  .eyebrow {
+    @apply text-[11px] font-medium uppercase tracking-[0.28em] text-bronze;
+  }
+
+  .btn-ink {
+    @apply inline-flex items-center justify-center bg-ink text-[11px] font-medium uppercase tracking-[0.22em] text-paper transition duration-300 hover:bg-bronze;
+  }
+
+  .btn-line {
+    @apply inline-flex items-center gap-3 text-[11px] font-medium uppercase tracking-[0.22em] text-ink underline decoration-gold underline-offset-[10px] transition hover:text-bronze;
+  }
+
+  .header-link {
+    @apply text-[12px] uppercase tracking-[0.18em] transition hover:text-gold;
+  }
+
+  .header-link[aria-current="page"] {
+    @apply text-gold;
+  }
+
+  .field-label {
+    @apply mb-2 block text-[10px] font-medium uppercase tracking-[0.2em] text-mist;
+  }
+
+  .filter-btn {
+    @apply border border-sand px-4 py-2 text-[11px] uppercase tracking-[0.16em] text-ink transition hover:border-ink;
+  }
+
+  .filter-btn.is-active {
+    @apply border-ink bg-ink text-paper;
+  }
+
+  .book-btn {
+    @apply inline-flex items-center justify-center border border-white/60 px-4 py-2.5 text-[11px] font-medium uppercase tracking-[0.2em] text-white transition hover:bg-white hover:text-ink;
+  }
+}
+
+.site-header.is-scrolled,
+.site-header.menu-open {
+  @apply border-b border-sand/80 bg-paper/95 text-ink backdrop-blur-md;
+}
+
+.site-header.is-scrolled .book-btn,
+.site-header.menu-open .book-btn {
+  @apply border-ink bg-ink text-paper hover:bg-bronze hover:text-paper;
+}
+
+.save-btn[aria-pressed="true"] {
+  @apply text-bronze;
+}
+
+.save-btn[aria-pressed="true"] svg {
+  fill: currentColor;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.hero-shadow {
+  text-shadow: 0 10px 40px rgb(0 0 0 / 0.45);
+}
+
+#menu-toggle span {
+  transform-origin: center;
+}
+
+#menu-toggle[aria-expanded="true"] span:nth-child(1) {
+  top: 19px;
+  transform: rotate(45deg);
+}
+
+#menu-toggle[aria-expanded="true"] span:nth-child(2) {
+  opacity: 0;
+}
+
+#menu-toggle[aria-expanded="true"] span:nth-child(3) {
+  top: 19px;
+  width: 1.5rem;
+  transform: rotate(-45deg);
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.rise {
+  animation: rise 0.8s ease both;
+}
+
+.rise-delay {
+  animation-delay: 0.12s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

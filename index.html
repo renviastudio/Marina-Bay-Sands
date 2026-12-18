@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marina Bay Sands | Above Beyond</title>
+  <meta name="description" content="A Tailwind recreation of Marina Bay Sands — the hotel, dining, shoppes, and bayfront experiences in Singapore.">
+  <meta name="theme-color" content="#f3f0ea">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/cormorant-garamond-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/output.css">
+</head>
+<body>
+  <a href="#content" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[80] focus:bg-paper focus:px-4 focus:py-2 focus:text-ink">Skip to content</a>
+
+  <header id="site-header" data-overlay class="site-header fixed inset-x-0 top-0 z-50 text-white transition-colors duration-300">
+    <div class="mx-auto flex h-20 max-w-[1440px] items-center justify-between gap-4 px-5 lg:px-10">
+      <a href="index.html" class="flex min-w-0 items-center gap-2 sm:gap-3" aria-label="Marina Bay Sands, home">
+        <svg viewBox="0 0 38 18" class="h-[18px] w-[38px] shrink-0" fill="currentColor" aria-hidden="true">
+          <path d="M37.2517 0H0.619794C0.582729 0 0.525926 0.0345308 0.561096 0.101313C0.763754 0.486797 1.66101 1.61042 4.12517 1.61042C4.60145 1.61042 7.02549 1.78952 7.9811 4.18004C8.56302 5.63577 9.27761 7.3109 9.70499 9.21991C10.7725 13.9948 10.5248 17.3897 10.4753 17.9259C10.4716 17.9728 10.5087 18 10.5427 18H15.8475C15.8475 18 15.981 9.04161 14.175 1.69077H16.6779C16.7995 2.35059 17.6401 7.30153 17.6401 18H23.0179C23.4403 7.65872 24.0858 2.37732 24.1738 1.69077H26.6727C24.9475 8.50612 24.8112 18 24.8112 18H30.1179C30.1475 18 30.1895 17.9741 30.1845 17.9284C30.1457 17.3773 29.9289 13.6835 30.9536 9.21991C31.4659 6.99175 32.1234 5.18332 32.8801 3.72466C33.6258 2.2873 34.602 1.80213 35.5949 1.51814C36.5878 1.23415 37.1534 0.406126 37.3142 0.0938573C37.334 0.0593265 37.308 0 37.2517 0Z"/>
+        </svg>
+        <span class="hidden truncate font-serif text-[11px] tracking-[0.14em] min-[400px]:inline sm:text-sm sm:tracking-[0.28em]">MARINA BAY SANDS</span>
+      </a>
+
+      <nav class="hidden items-center gap-8 lg:flex" aria-label="Primary">
+        <div class="group relative">
+          <a class="header-link" href="stay.html">Stay</a>
+          <div class="invisible absolute left-1/2 top-full z-50 w-56 -translate-x-1/2 pt-4 opacity-0 transition group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
+            <div class="bg-paper p-5 text-ink shadow-2xl">
+              <a class="block py-2 text-sm hover:text-bronze" href="stay.html#sands">Sands Collection</a>
+              <a class="block py-2 text-sm hover:text-bronze" href="stay.html#paiza">Paiza Collection</a>
+              <a class="block py-2 text-sm hover:text-bronze" href="stay.html">All rooms</a>
+            </div>
+          </div>
+        </div>
+        <div class="group relative">
+          <a class="header-link" href="dine.html">Dine</a>
+          <div class="invisible absolute left-1/2 top-full z-50 w-60 -translate-x-1/2 pt-4 opacity-0 transition group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
+            <div class="bg-paper p-5 text-ink shadow-2xl">
+              <a class="block py-2 text-sm hover:text-bronze" href="dine.html#waku-ghin">Waku Ghin</a>
+              <a class="block py-2 text-sm hover:text-bronze" href="dine.html#cut">CUT</a>
+              <a class="block py-2 text-sm hover:text-bronze" href="dine.html#ce-la-vi">CÉ LA VI</a>
+              <a class="block py-2 text-sm hover:text-bronze" href="dine.html">All dining</a>
+            </div>
+          </div>
+        </div>
+        <a class="header-link" href="shop.html">Shop</a>
+        <div class="group relative">
+          <a class="header-link" href="experiences.html">Experience</a>
+          <div class="invisible absolute left-1/2 top-full z-50 w-64 -translate-x-1/2 pt-4 opacity-0 transition group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
+            <div class="bg-paper p-5 text-ink shadow-2xl">
+              <a class="block py-2 text-sm hover:text-bronze" href="experiences.html#skypark">SkyPark</a>
+              <a class="block py-2 text-sm hover:text-bronze" href="experiences.html#spectra">Spectra</a>
+              <a class="block py-2 text-sm hover:text-bronze" href="experiences.html#museum">ArtScience Museum</a>
+              <a class="block py-2 text-sm hover:text-bronze" href="experiences.html#meetings">Meetings</a>
+            </div>
+          </div>
+        </div>
+        <a class="header-link" href="offers.html">Offers</a>
+      </nav>
+
+      <div class="flex items-center gap-2 sm:gap-3">
+        <button type="button" class="grid h-10 w-10 place-items-center" data-open-search aria-label="Search">
+          <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M16 16l5 5"/></svg>
+        </button>
+        <button type="button" class="relative grid h-10 w-10 place-items-center" data-open-saved aria-label="Saved">
+          <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 20s-7-4.35-7-9a4 4 0 0 1 7-2 4 4 0 0 1 7 2c0 4.65-7 9-7 9z"/></svg>
+          <span id="saved-count" class="absolute right-1 top-1 hidden min-w-4 bg-gold px-1 text-center text-[9px] leading-4 text-ink"></span>
+        </button>
+        <button type="button" class="book-btn hidden sm:inline-flex" data-book>Book</button>
+        <button type="button" id="menu-toggle" class="relative h-10 w-10 lg:hidden" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+          <span class="absolute left-2 top-[13px] h-px w-6 bg-current transition"></span>
+          <span class="absolute left-2 top-[19px] h-px w-6 bg-current transition"></span>
+          <span class="absolute left-2 top-[25px] h-px w-4 bg-current transition"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-menu" class="fixed inset-0 z-40 hidden overflow-auto bg-paper text-ink lg:hidden">
+    <nav class="mx-auto flex max-w-lg flex-col gap-8 px-6 pb-16 pt-28" aria-label="Mobile">
+      <div>
+        <a class="font-serif text-5xl" href="stay.html">Stay</a>
+        <div class="mt-3 flex flex-col gap-2 text-sm text-mist">
+          <a href="stay.html#sands">Sands Collection</a>
+          <a href="stay.html#paiza">Paiza Collection</a>
+        </div>
+      </div>
+      <div>
+        <a class="font-serif text-5xl" href="dine.html">Dine</a>
+        <div class="mt-3 flex flex-col gap-2 text-sm text-mist">
+          <a href="dine.html#waku-ghin">Waku Ghin</a>
+          <a href="dine.html#cut">CUT</a>
+          <a href="dine.html#ce-la-vi">CÉ LA VI</a>
+        </div>
+      </div>
+      <a class="font-serif text-5xl" href="shop.html">Shop</a>
+      <div>
+        <a class="font-serif text-5xl" href="experiences.html">Experience</a>
+        <div class="mt-3 flex flex-col gap-2 text-sm text-mist">
+          <a href="experiences.html#skypark">SkyPark</a>
+          <a href="experiences.html#spectra">Spectra</a>
+          <a href="experiences.html#museum">ArtScience Museum</a>
+        </div>
+      </div>
+      <a class="font-serif text-5xl" href="offers.html">Offers</a>
+      <button type="button" class="btn-ink w-fit px-6 py-3.5" data-book>Book a stay</button>
+    </nav>
+  </div>
+
+  <main id="content">
+    <section class="relative min-h-[100svh] bg-espresso text-white">
+      <img src="assets/images/hero.jpg" alt="Aerial view of Marina Bay Sands at dusk, three towers joined by the SkyPark, with the ArtScience Museum in the foreground" class="absolute inset-0 h-full w-full object-cover" width="1600" height="1234" fetchpriority="high">
+      <div class="absolute inset-0 bg-gradient-to-b from-ink/55 via-ink/15 to-ink/75"></div>
+      <div class="relative z-10 mx-auto flex min-h-[100svh] max-w-[1440px] flex-col justify-end px-5 pb-40 pt-28 lg:px-10">
+        <p class="rise text-[11px] uppercase tracking-[0.32em] text-gold">Singapore · Marina Bay</p>
+        <h1 class="rise rise-delay hero-shadow mt-4 font-serif text-6xl font-medium leading-[0.88] sm:text-8xl lg:text-9xl">Above<br><span class="italic">Beyond</span></h1>
+        <p class="rise mt-6 max-w-md text-sm leading-relaxed text-white/85 sm:text-base">The resort on the bay: a hotel in the sky, kitchens with a point of view, and a waterfront that becomes a theatre after dark.</p>
+        <a class="rise mt-8 inline-flex w-fit items-center gap-3 text-[11px] uppercase tracking-[0.22em] text-white underline decoration-gold underline-offset-[10px]" href="experiences.html">Explore the resort</a>
+      </div>
+      <p class="absolute bottom-36 right-8 hidden origin-center -rotate-90 text-[10px] tracking-[0.35em] text-white/70 xl:block">EST. 2010</p>
+    </section>
+
+    <div id="booking" class="relative z-20 mx-auto -mt-28 max-w-[1440px] px-5 lg:px-10">
+      <form data-booking-form class="bg-paper p-5 shadow-[0_24px_70px_rgb(20_18_16/0.18)] sm:p-7" novalidate>
+        <div class="grid gap-5 lg:grid-cols-[1fr_1fr_1.4fr_auto] lg:items-end">
+          <label class="block">
+            <span class="field-label">Arrival</span>
+            <input name="checkin" type="date" required class="w-full border-b border-sand bg-transparent py-2 text-sm outline-none">
+          </label>
+          <label class="block">
+            <span class="field-label">Departure</span>
+            <input name="checkout" type="date" required class="w-full border-b border-sand bg-transparent py-2 text-sm outline-none">
+          </label>
+          <div class="grid grid-cols-3 gap-2">
+            <div class="border border-sand px-2 py-2">
+              <span class="block text-[10px] uppercase tracking-[0.16em] text-mist">Rooms</span>
+              <span class="mt-1 flex items-center justify-between">
+                <button type="button" class="text-lg leading-none disabled:opacity-30" data-step="rooms" data-dir="-1" aria-label="Fewer rooms">−</button>
+                <span data-count="rooms">1</span>
+                <button type="button" class="text-lg leading-none disabled:opacity-30" data-step="rooms" data-dir="1" aria-label="More rooms">+</button>
+              </span>
+              <input type="hidden" name="rooms" value="1">
+            </div>
+            <div class="border border-sand px-2 py-2">
+              <span class="block text-[10px] uppercase tracking-[0.16em] text-mist">Adults</span>
+              <span class="mt-1 flex items-center justify-between">
+                <button type="button" class="text-lg leading-none disabled:opacity-30" data-step="adults" data-dir="-1" aria-label="Fewer adults">−</button>
+                <span data-count="adults">2</span>
+                <button type="button" class="text-lg leading-none disabled:opacity-30" data-step="adults" data-dir="1" aria-label="More adults">+</button>
+              </span>
+              <input type="hidden" name="adults" value="2">
+            </div>
+            <div class="border border-sand px-2 py-2">
+              <span class="block text-[10px] uppercase tracking-[0.16em] text-mist">Children</span>
+              <span class="mt-1 flex items-center justify-between">
+                <button type="button" class="text-lg leading-none disabled:opacity-30" data-step="children" data-dir="-1" aria-label="Fewer children">−</button>
+                <span data-count="children">0</span>
+                <button type="button" class="text-lg leading-none disabled:opacity-30" data-step="children" data-dir="1" aria-label="More children">+</button>
+              </span>
+              <input type="hidden" name="children" value="0">
+            </div>
+          </div>
+          <button type="submit" class="btn-ink px-6 py-4">Check availability</button>
+        </div>
+        <div data-booking-result class="hidden mt-5 border-t border-sand pt-5" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+
+    <section class="mx-auto max-w-[1440px] px-5 py-20 lg:px-10 lg:py-28" aria-labelledby="stories-title">
+      <div class="grid items-end gap-8 lg:grid-cols-12">
+        <div class="lg:col-span-4">
+          <p class="eyebrow">Journal</p>
+          <h2 id="stories-title" class="mt-4 font-serif text-5xl leading-[0.95] sm:text-6xl">Stories of Above Beyond</h2>
+        </div>
+        <p class="max-w-xl text-sm leading-relaxed text-mist lg:col-span-6 lg:col-start-7 sm:text-base">Notes from the house and the city around it — for the guest who wants the resort before they land, and Singapore once they do. Two ways of staying sit at the centre of it.</p>
+      </div>
+
+      <div class="mt-12 grid gap-5 lg:grid-cols-12">
+        <a href="stay.html#paiza" class="group relative min-h-[460px] overflow-hidden bg-espresso lg:col-span-7">
+          <img src="assets/images/room-a.jpg" alt="A generous hotel suite with a sitting area, tall mirrors, and a dressed king bed" class="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-105" loading="lazy">
+          <div class="absolute inset-0 bg-gradient-to-t from-ink/80 via-ink/10 to-transparent"></div>
+          <div class="absolute bottom-0 p-6 text-white sm:p-8">
+            <p class="text-[11px] uppercase tracking-[0.24em] text-gold">01 — Private</p>
+            <h3 class="mt-2 font-serif text-4xl sm:text-5xl">The Paiza Collection</h3>
+            <p class="mt-3 max-w-sm text-sm text-white/80">Suites with a separate lounge, and a team that learns how you take the morning.</p>
+          </div>
+        </a>
+        <a href="stay.html#sands" class="group relative min-h-[460px] overflow-hidden bg-espresso lg:col-span-5 lg:mt-16">
+          <img src="assets/images/room-c.jpg" alt="A contemporary hotel bedroom with a wide bed, linen, and brass reading lights" class="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-105" loading="lazy">
+          <div class="absolute inset-0 bg-gradient-to-t from-ink/80 via-ink/10 to-transparent"></div>
+          <div class="absolute bottom-0 p-6 text-white sm:p-8">
+            <p class="text-[11px] uppercase tracking-[0.24em] text-gold">02 — The hotel</p>
+            <h3 class="mt-2 font-serif text-4xl sm:text-5xl">The Sands Collection</h3>
+            <p class="mt-3 max-w-sm text-sm text-white/80">Bay-facing rooms and club floors, in the towers everyone already knows from the water.</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="bg-bay py-20 text-paper lg:py-28" aria-labelledby="flavour-title">
+      <div class="mx-auto flex max-w-[1440px] flex-wrap items-end justify-between gap-6 px-5 lg:px-10">
+        <div class="max-w-2xl">
+          <p class="text-[11px] uppercase tracking-[0.28em] text-gold">Dining</p>
+          <h2 id="flavour-title" class="mt-4 font-serif text-5xl leading-[0.95] sm:text-6xl">An Atlas of Flavour</h2>
+          <p class="mt-5 max-w-lg text-sm leading-relaxed text-white/75">Counters, grills, and dining rooms along the same promenade — each with a kitchen that is the reason to leave the room.</p>
+        </div>
+        <div class="flex items-center gap-3">
+          <button type="button" class="grid h-11 w-11 place-items-center border border-white/30 hover:border-gold hover:text-gold" data-scroll="#flavour-row" data-dir="-1" aria-label="Previous restaurants">←</button>
+          <button type="button" class="grid h-11 w-11 place-items-center border border-white/30 hover:border-gold hover:text-gold" data-scroll="#flavour-row" data-dir="1" aria-label="Next restaurants">→</button>
+          <a class="ml-2 hidden text-[11px] uppercase tracking-[0.2em] text-gold underline underline-offset-8 sm:inline" href="dine.html">All dining</a>
+        </div>
+      </div>
+      <div id="flavour-row" class="no-scrollbar mt-10 flex snap-x gap-5 overflow-x-auto px-5 pb-2 lg:px-10">
+        <a href="dine.html#waku-ghin" class="group w-[78vw] shrink-0 snap-start sm:w-[320px]">
+          <div class="aspect-[4/5] overflow-hidden bg-ink">
+            <img src="assets/images/sushi.jpg" alt="Salmon rolls on a dark ceramic plate" class="h-full w-full object-cover transition duration-700 group-hover:scale-105" loading="lazy">
+          </div>
+          <p class="mt-4 text-[10px] uppercase tracking-[0.22em] text-gold">Japanese</p>
+          <h3 class="mt-1 font-serif text-3xl">Waku Ghin</h3>
+        </a>
+        <a href="dine.html#cut" class="group w-[78vw] shrink-0 snap-start sm:w-[320px]">
+          <div class="aspect-[4/5] overflow-hidden bg-ink">
+            <img src="assets/images/steak.jpg" alt="Sliced steak on a wooden board" class="h-full w-full object-cover transition duration-700 group-hover:scale-105" loading="lazy">
+          </div>
+          <p class="mt-4 text-[10px] uppercase tracking-[0.22em] text-gold">Steakhouse</p>
+          <h3 class="mt-1 font-serif text-3xl">CUT</h3>
+        </a>
+        <a href="dine.html#spago" class="group w-[78vw] shrink-0 snap-start sm:w-[320px]">
+          <div class="aspect-[4/5] overflow-hidden bg-ink">
+            <img src="assets/images/dining.jpg" alt="A fine-dining plate being set on a candlelit table" class="h-full w-full object-cover transition duration-700 group-hover:scale-105" loading="lazy">
+          </div>
+          <p class="mt-4 text-[10px] uppercase tracking-[0.22em] text-gold">Californian</p>
+          <h3 class="mt-1 font-serif text-3xl">Spago</h3>
+        </a>
+        <a href="dine.html#ce-la-vi" class="group w-[78vw] shrink-0 snap-start sm:w-[320px]">
+          <div class="aspect-[4/5] overflow-hidden bg-ink">
+            <img src="assets/images/gardens.jpg" alt="Marina Bay Sands lit at night across the water, beside the Merlion" class="h-full w-full object-cover object-[30%_center] transition duration-700 group-hover:scale-105" loading="lazy">
+          </div>
+          <p class="mt-4 text-[10px] uppercase tracking-[0.22em] text-gold">Rooftop</p>
+          <h3 class="mt-1 font-serif text-3xl">CÉ LA VI</h3>
+        </a>
+        <a href="dine.html#black-tap" class="group w-[78vw] shrink-0 snap-start sm:w-[320px]">
+          <div class="aspect-[4/5] overflow-hidden bg-ink">
+            <img src="assets/images/restaurant.jpg" alt="A shared table of burgers and fries" class="h-full w-full object-cover transition duration-700 group-hover:scale-105" loading="lazy">
+          </div>
+          <p class="mt-4 text-[10px] uppercase tracking-[0.22em] text-gold">Casual</p>
+          <h3 class="mt-1 font-serif text-3xl">Black Tap</h3>
+        </a>
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-[1440px] px-5 py-20 lg:px-10 lg:py-28" aria-labelledby="iconic-title">
+      <div class="flex flex-wrap items-end justify-between gap-6">
+        <div>
+          <p class="eyebrow">The bay</p>
+          <h2 id="iconic-title" class="mt-4 font-serif text-5xl leading-[0.95] sm:text-6xl">Iconic experiences</h2>
+        </div>
+        <a class="btn-line" href="experiences.html">Plan an evening</a>
+      </div>
+      <div class="mt-12 grid gap-4 lg:grid-cols-12">
+        <a href="experiences.html#skypark" class="group relative min-h-[520px] overflow-hidden bg-espresso lg:col-span-7 lg:row-span-2">
+          <img src="assets/images/hero.jpg" alt="The SkyPark linking the three towers of Marina Bay Sands" class="absolute inset-0 h-full w-full object-cover object-[center_20%] transition duration-700 group-hover:scale-105" loading="lazy">
+          <div class="absolute inset-0 bg-gradient-to-t from-ink/80 via-transparent to-ink/20"></div>
+          <div class="absolute bottom-0 p-6 text-white sm:p-8">
+            <p class="text-[11px] uppercase tracking-[0.24em] text-gold">Height</p>
+            <h3 class="mt-2 font-serif text-4xl sm:text-5xl">Sands SkyPark</h3>
+            <p class="mt-3 max-w-sm text-sm text-white/80">The observation deck is open to visitors. The infinity pool stays with hotel guests.</p>
+          </div>
+        </a>
+        <a href="experiences.html#spectra" class="group relative min-h-[250px] overflow-hidden bg-espresso lg:col-span-5">
+          <img src="assets/images/gardens.jpg" alt="Light beams rising from Marina Bay Sands at night" class="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-105" loading="lazy">
+          <div class="absolute inset-0 bg-gradient-to-t from-ink/75 to-transparent"></div>
+          <div class="absolute bottom-0 p-6 text-white">
+            <p class="text-[11px] uppercase tracking-[0.24em] text-gold">After dark</p>
+            <h3 class="mt-2 font-serif text-4xl">Spectra</h3>
+          </div>
+        </a>
+        <a href="experiences.html#museum" class="group relative min-h-[250px] overflow-hidden bg-espresso lg:col-span-5">
+          <img src="assets/images/hero.jpg" alt="The lotus-shaped ArtScience Museum beside the bay" class="absolute inset-0 h-full w-full object-cover object-[18%_88%] transition duration-700 group-hover:scale-105" loading="lazy">
+          <div class="absolute inset-0 bg-gradient-to-t from-ink/75 to-ink/10"></div>
+          <div class="absolute bottom-0 p-6 text-white">
+            <p class="text-[11px] uppercase tracking-[0.24em] text-gold">Form</p>
+            <h3 class="mt-2 font-serif text-4xl">ArtScience Museum</h3>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="border-y border-sand bg-ivory" aria-labelledby="season-title">
+      <div class="mx-auto max-w-[1440px] px-5 py-20 lg:px-10 lg:py-28">
+        <p class="eyebrow">December</p>
+        <h2 id="season-title" class="mt-4 max-w-3xl font-serif text-5xl leading-[0.95] sm:text-6xl">What’s on this season</h2>
+        <div class="mt-12 grid gap-10 md:grid-cols-3">
+          <a href="offers.html#festive" class="group">
+            <div class="aspect-[4/5] overflow-hidden bg-espresso">
+              <img src="assets/images/gardens.jpg" alt="The bayfront lit for the evening" class="h-full w-full object-cover transition duration-700 group-hover:scale-105" loading="lazy">
+            </div>
+            <p class="mt-4 text-[10px] uppercase tracking-[0.22em] text-bronze">1–31 December</p>
+            <h3 class="mt-2 font-serif text-3xl">Harbour lights</h3>
+            <p class="mt-2 text-sm leading-relaxed text-mist">Long dinners, then the water. The show plays out in front of the Event Plaza.</p>
+          </a>
+          <a href="offers.html#table" class="group">
+            <div class="aspect-[4/5] overflow-hidden bg-espresso">
+              <img src="assets/images/dessert.jpg" alt="Glass jars of cream dessert topped with strawberries" class="h-full w-full object-cover transition duration-700 group-hover:scale-105" loading="lazy">
+            </div>
+            <p class="mt-4 text-[10px] uppercase tracking-[0.22em] text-bronze">Evenings</p>
+            <h3 class="mt-2 font-serif text-3xl">Chef’s tables</h3>
+            <p class="mt-2 text-sm leading-relaxed text-mist">A shorter menu, a closer seat, and the kitchen deciding the order of things.</p>
+          </a>
+          <a href="offers.html#festive" class="group">
+            <div class="aspect-[4/5] overflow-hidden bg-espresso">
+              <img src="assets/images/room-c.jpg" alt="A calm hotel bedroom dressed in linen and brass light" class="h-full w-full object-cover transition duration-700 group-hover:scale-105" loading="lazy">
+            </div>
+            <p class="mt-4 text-[10px] uppercase tracking-[0.22em] text-bronze">Stays</p>
+            <h3 class="mt-2 font-serif text-3xl">Festive harbour stay</h3>
+            <p class="mt-2 text-sm leading-relaxed text-mist">Three nights with breakfast, timed for the week the city stays up late.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="mx-auto grid max-w-[1440px] items-center gap-10 px-5 py-20 lg:grid-cols-2 lg:px-10 lg:py-28" aria-labelledby="lifestyle-title">
+      <div class="overflow-hidden bg-espresso">
+        <img src="assets/images/fashion.jpg" alt="A guest in a burgundy coat carrying shopping bags" class="aspect-[5/4] h-full w-full object-cover" loading="lazy">
+      </div>
+      <div>
+        <p class="eyebrow">Sands Lifestyle</p>
+        <h2 id="lifestyle-title" class="mt-4 font-serif text-5xl leading-[0.95] sm:text-6xl">Love, curated slowly</h2>
+        <p class="mt-5 max-w-md text-sm leading-relaxed text-mist sm:text-base">Privileges that follow a day here — from the room key to a table and on into the shoppes — instead of a stack of separate tickets.</p>
+        <a class="btn-line mt-8" href="offers.html#lifestyle">See privileges</a>
+      </div>
+    </section>
+
+    <section class="bg-espresso py-20 text-paper lg:py-28" aria-labelledby="style-title">
+      <div class="mx-auto grid max-w-[1440px] gap-12 px-5 lg:grid-cols-12 lg:px-10">
+        <div class="lg:col-span-5">
+          <p class="text-[11px] uppercase tracking-[0.28em] text-gold">The Shoppes</p>
+          <h2 id="style-title" class="mt-4 font-serif text-5xl leading-[0.95] sm:text-6xl">Sophisticated style</h2>
+          <p class="mt-5 max-w-md text-sm leading-relaxed text-white/70">Flagship houses under one roof, from couture to watchmaking, along a canal of light inside the podium.</p>
+          <ul class="mt-8 grid grid-cols-2 gap-x-6 gap-y-3 font-serif text-2xl">
+            <li>Louis Vuitton</li>
+            <li>Chanel</li>
+            <li>Hermès</li>
+            <li>Dior</li>
+            <li>Cartier</li>
+            <li>Bvlgari</li>
+          </ul>
+          <a class="mt-8 inline-flex text-[11px] uppercase tracking-[0.22em] text-gold underline underline-offset-8" href="shop.html">Enter the shoppes</a>
+        </div>
+        <div class="grid gap-4 sm:grid-cols-2 lg:col-span-7">
+          <img src="assets/images/jewellery.jpg" alt="A pearl necklace in an open box" class="aspect-[4/5] h-full w-full object-cover" loading="lazy">
+          <img src="assets/images/watch.jpg" alt="A steel chronograph watch" class="aspect-[4/5] h-full w-full object-cover sm:mt-10" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section class="mx-auto grid max-w-[1440px] gap-8 px-5 py-16 sm:grid-cols-3 lg:px-10" aria-label="Arrival">
+      <div>
+        <p class="eyebrow">Address</p>
+        <p class="mt-3 font-serif text-3xl leading-tight">10 Bayfront Avenue<br>Singapore 018956</p>
+      </div>
+      <div>
+        <p class="eyebrow">Arrival</p>
+        <p class="mt-3 text-sm leading-relaxed text-mist">Bayfront MRT, on the Circle and Downtown lines, opens into the mall. Gardens by the Bay is a sheltered walk away.</p>
+      </div>
+      <div>
+        <p class="eyebrow">The show</p>
+        <p class="mt-3 text-sm leading-relaxed text-mist">Spectra plays on the water in front of the Event Plaza. Come down after dinner rather than guessing a clock.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-espresso text-paper">
+    <div class="mx-auto grid max-w-[1440px] gap-12 px-5 py-16 lg:grid-cols-12 lg:px-10">
+      <div class="lg:col-span-4">
+        <p class="font-serif text-2xl tracking-[0.18em]">MARINA BAY SANDS</p>
+        <p class="mt-4 max-w-sm text-sm leading-relaxed text-white/70">Hotel, dining, shoppes, and the skyline the bay is known for — gathered in one address.</p>
+        <form data-newsletter class="mt-6">
+          <label class="field-label !text-white/50" for="footer-email">Notes from the house</label>
+          <div class="flex flex-col gap-3 sm:flex-row">
+            <input id="footer-email" type="email" required placeholder="Email address" class="w-full border-b border-white/30 bg-transparent py-3 text-sm outline-none placeholder:text-white/40">
+            <button type="submit" class="btn-ink bg-paper px-5 py-3 text-ink hover:bg-gold">Join</button>
+          </div>
+          <p data-newsletter-note class="mt-3 hidden text-sm text-gold" role="status"></p>
+        </form>
+      </div>
+      <div class="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:col-span-8">
+        <div>
+          <p class="text-[11px] uppercase tracking-[0.22em] text-gold">Explore</p>
+          <ul class="mt-4 space-y-2 text-sm text-white/75">
+            <li><a class="hover:text-gold" href="stay.html">Stay</a></li>
+            <li><a class="hover:text-gold" href="dine.html">Dine</a></li>
+            <li><a class="hover:text-gold" href="shop.html">Shop</a></li>
+            <li><a class="hover:text-gold" href="experiences.html">Experience</a></li>
+            <li><a class="hover:text-gold" href="offers.html">Offers</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="text-[11px] uppercase tracking-[0.22em] text-gold">Visit</p>
+          <ul class="mt-4 space-y-2 text-sm text-white/75">
+            <li><a class="hover:text-gold" href="experiences.html#skypark">SkyPark</a></li>
+            <li><a class="hover:text-gold" href="experiences.html#museum">ArtScience Museum</a></li>
+            <li><a class="hover:text-gold" href="experiences.html#spectra">Spectra</a></li>
+            <li><a class="hover:text-gold" href="experiences.html#gardens">Gardens by the Bay</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="text-[11px] uppercase tracking-[0.22em] text-gold">Plan</p>
+          <ul class="mt-4 space-y-2 text-sm text-white/75">
+            <li><a class="hover:text-gold" href="offers.html#lifestyle">Sands Lifestyle</a></li>
+            <li><a class="hover:text-gold" href="experiences.html#meetings">Meetings</a></li>
+            <li><a class="hover:text-gold" href="offers.html">This season</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-white/10">
+      <div class="mx-auto flex max-w-[1440px] flex-col gap-3 px-5 py-6 text-xs leading-relaxed text-white/50 sm:flex-row sm:items-center sm:justify-between lg:px-10">
+        <p>Coursework recreation built with Tailwind CSS. Not the official Marina Bay Sands site, and it cannot hold a room.</p>
+        <p>10 Bayfront Avenue, Singapore 018956</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
